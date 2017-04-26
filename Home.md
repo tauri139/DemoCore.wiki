@@ -19,7 +19,7 @@ Avame Visual studio 2015.
 
 Ning seejärel SQL Server Object Exploreri: `view -> SQL Server Object Explorer`. Vaatame, et andmebaas oleks olemas. 
 
-Loome uue projekti `File->New->Project` sealt valime `Templates->Visual C#->.NET Core` ning `Console Application`.
+Loome uue projekti `File->New->Project` sealt valime `Templates->Visual C#->.NET Core` ning `Console Application`. Paneme nimeks DemoConsole. 
 
 project.jsoni alt näeme sõltuvusi, mis on installitud.
 
