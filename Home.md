@@ -77,9 +77,9 @@ Update-Database
 ```
 Kuna see on esimene kord, siis luuakse ka tabel enne kui migratsioon toimub. 
 
-´SQL Server Object Explorer´'ist saab vaadata, kas andmebaas ka loodi (refresh kõigepealt). Peaks asuma ´SQL Server -> (localdb)\MSSQLLocalDB(SQL Server 13.0...) ->Databases->ActorDb´.
+`SQL Server Object Explorer`'ist saab vaadata, kas andmebaas ka loodi (refresh kõigepealt). Peaks asuma `SQL Server -> (localdb)\MSSQLLocalDB(SQL Server 13.0...) ->Databases->ActorDb`.
 
-Loome esimese näitleja andmebaasi käsitsi, selleks parem klikk dbo.Actors tabelil ja sealt ´view data´. Id luuakse automaatselt peale teiste andmete sisestamist. Lisame tabelisse: False - 54 - James Baldwin.
+Loome esimese näitleja andmebaasi käsitsi, selleks parem klikk dbo.Actors tabelil ja sealt `view data`. Id luuakse automaatselt peale teiste andmete sisestamist. Lisame tabelisse: False - 54 - James Baldwin.
 
 Pole väga mõtet neid käsitsi lisada, seega liigume edasi. 
 
