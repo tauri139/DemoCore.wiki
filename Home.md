@@ -9,7 +9,9 @@ Sellega kontrollime, kas on olemas mssqllocaldb. Kui on olemas, siis
 ```
 sqllocaldb info mssqllocaldb
 ```
-Kui sellega tekkib error `The automatic instance "mssqllocaldb" is not created`, siis tuleb käivtada mssqllocal käsklsega: ```
+Kui sellega tekkib error `The automatic instance "mssqllocaldb" is not created`, siis tuleb käivtada mssqllocal käsklsega:
+
+```
 sqllocaldb.exe s MSSQLLocalDB
 ```
 
